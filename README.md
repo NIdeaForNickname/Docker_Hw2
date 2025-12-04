@@ -10,5 +10,4 @@
 
 # Amazonlinux
 
-<img width="831" height="290" alt="image" src="https://github.com/user-attachments/assets/c15ff676-de45-404f-8d6a-d79c04ff9589" />
-
+<img width="654" height="239" alt="image" src="https://github.com/user-attachments/assets/700c226b-62ad-4662-8ec5-aeaf2737e4ac" />
